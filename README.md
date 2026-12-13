@@ -1,93 +1,88 @@
-# HostDeck
+HostDeck
 
+HostDeck is an Android remote control for Kodi. It also provides mouse and system audio controls for a computer through KDE Connect. The phone and the devices it controls should be on the same trusted local network.
 
+The Android app is the main project. desktop-receiver/ contains a legacy computer-side mouse receiver for older HostDeck versions and manual testing. The current Android app connects directly through KDE Connect and does not require that receiver.
 
-## Getting started
+Features
+Kodi remote
+Automatically discovers Kodi devices on the local network using mDNS/NSD.
+Lets you configure a Kodi IP address, HTTP port, and optional password.
+Provides directional navigation, select, back, home, info, context menu, and on-screen display controls.
+Shows playback status and lets you control playback, seeking, volume, subtitles, and audio streams.
+Browses movies, TV shows, music, and supported Kodi add-ons.
+Supports library scanning and cleaning, sending text to Kodi, and opening a media URL in Kodi.
+Includes Kodi power and application actions. Use system-level actions with care.
+Mouse and computer audio
+Uses KDE Connect to discover and pair with a computer.
+Provides a touchpad with pointer movement, clicks, and scrolling.
+Supports system audio controls when the required KDE Connect plugin and outputs are available on the computer.
+Starts KDE Connect discovery when the Mouse tab is opened, rather than while the app is starting.
+App preferences
+Multiple themes and accent colors.
+Interface languages: Polish, English, German, Spanish, French, Russian, Ukrainian, Czech, Slovak, Hungarian, Belarusian, Chinese, Japanese, Persian, and Arabic (Saudi Arabia).
+Configurable mouse control layout and button appearance.
+Requirements
+Android 7.0 (API 24) or later.
+Kodi with its web server / JSON-RPC over HTTP enabled for Kodi controls.
+A computer running KDE Connect for the current mouse and system-audio integration.
+The phone and computer must be on the same local network for device discovery and connections.
+Connect to Kodi
+In Kodi, enable its web server in Settings → Services → Control. Menu names may vary by Kodi version.
+Note the computer's IP address and the configured HTTP port (Kodi commonly uses 8080). Set a username and password in Kodi if desired.
+Open HostDeck's connection settings and enter the IP address, port, and matching credentials. Alternatively, wait for Kodi to appear through automatic discovery.
+Keep the phone and Kodi device on the same trusted network.
+Kodi's HTTP interface is not encrypted by this app. Use it only on a trusted local network, set Kodi credentials where appropriate, and do not expose the Kodi web server to the public internet.
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+Connect to KDE Connect
+Install and start KDE Connect on the computer.
+Make sure the phone and computer are connected to the same local network and that local-network discovery and traffic are permitted.
+In HostDeck, open the Mouse tab and select the computer.
+Pair HostDeck from KDE Connect on the computer and accept the pairing on both devices.
+Enable KDE Connect's mouse and system-volume plugins on the computer for those controls, if they are available in its KDE Connect build.
+Pair only with devices you recognize. If a pairing verification key is shown, compare it with the key on the computer before accepting.
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+Open and build in Android Studio
+Clone or download this repository.
+In Android Studio, choose Open and select the folder containing this README.md and settings.gradle.kts.
+Allow Gradle sync to finish and install the Android SDK requested by the project if Android Studio prompts you.
+Select the app run configuration and an Android device or emulator, then click Run.
+The project uses Gradle, Kotlin, and Jetpack Compose. Android SDK values in app/build.gradle.kts:
 
-## Add your files
+Setting	Value
+minSdk	24 (Android 7.0)
+targetSdk	34
+compileSdk	34
+versionName	1.0
+Build from a terminal in the project root:
 
-* [Create](https://docs.gitlab.com/user/project/repository/web_editor/#create-a-file) or [upload](https://docs.gitlab.com/user/project/repository/web_editor/#upload-a-file) files
-* [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
+# Linux or macOS
+./gradlew :app:assembleDebug
+./gradlew :app:assembleRelease
+On Windows, use gradlew.bat instead of ./gradlew.
 
-```
-cd existing_repo
-git remote add origin https://gitlab.com/adkomtel/HostGeck.git
-git branch -M main
-git push -uf origin main
-```
+The debug APK is written to app/build/outputs/apk/debug/app-debug.apk. The release build is minified and resource-shrunk. The current Gradle configuration does not define a release signing key, so app/build/outputs/apk/release/app-release-unsigned.apk must be signed before normal installation or distribution.
 
-## Integrate with your tools
+Do not commit signing keys, passwords, or machine-specific local.properties. The root .gitignore excludes common build outputs and local signing files.
 
-* [Set up project integrations](https://gitlab.com/adkomtel/HostGeck/-/settings/integrations)
+Project layout
+.
+├── app/
+│   └── src/main/
+│       ├── java/com/hostdeck/app/   # Kotlin app, Kodi, discovery, KDE Connect
+│       └── res/                     # Android resources and app icon
+├── desktop-receiver/                # Legacy standalone computer receiver
+├── gradle/                          # Gradle wrapper configuration
+├── .gitignore
+├── build.gradle.kts
+├── gradlew
+├── gradlew.bat
+└── settings.gradle.kts
+Language:
+AR-SA,BE,CS,DE,EN,ES,FA,FR,HU,JA,PL,RU,SK,UK,ZH
 
-## Collaborate with your team
+License
+The repository includes a LICENSE file. Refer to that file for the app's license and terms.
 
-* [Invite team members and collaborators](https://docs.gitlab.com/user/project/members/)
-* [Create a new merge request](https://docs.gitlab.com/user/project/merge_requests/creating_merge_requests/)
-* [Automatically close issues from merge requests](https://docs.gitlab.com/user/project/issues/managing_issues/#closing-issues-automatically)
-* [Enable merge request approvals](https://docs.gitlab.com/user/project/merge_requests/approvals/)
-* [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
-
-## Test and Deploy
-
-Use the built-in continuous integration in GitLab.
-
-* [Get started with GitLab CI/CD](https://docs.gitlab.com/ci/quick_start/)
-* [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/user/application_security/sast/)
-* [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/topics/autodevops/requirements/)
-* [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/user/clusters/agent/)
-* [Set up protected environments](https://docs.gitlab.com/ci/environments/protected_environments/)
-
-***
-
-# Editing this README
-
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
-
-## Suggestions for a good README
-
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
-
-## Name
-Choose a self-explaining name for your project.
-
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
-
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
-
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
-
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
-
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
-
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
-
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
-
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
-
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
-
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
-
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
-
-## License
-For open source projects, say how it is licensed.
-
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+Project website
+HostDeck Android Pilot — Kodi remote and laptop mouse
