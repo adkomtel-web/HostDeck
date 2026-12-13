@@ -1,0 +1,15 @@
+<resources>
+    <style name="Theme.KodiRemote" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#19C5D8</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowBackground">#101522</item>
+        <item name="android:colorBackground">#101522</item>
+        <item name="android:statusBarColor">#101522</item>
+        <item name="android:navigationBarColor">#101522</item>
+        <item name="android:windowSplashScreenBackground">#101522</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_full</item>
+        <item name="android:windowSplashScreenAnimationDuration">150</item>
+    </style>
+</resources>
