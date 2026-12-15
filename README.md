@@ -137,8 +137,7 @@ The root `.gitignore` excludes common build outputs and local signing files.
 ├── gradlew.bat
 └── settings.gradle.kts
 ```
-## Language: 
-AR-SA,BE,CS,DE,EN,ES,FA,FR,HU,JA,PL,RU,SK,UK,ZH
+
 ## License
 
 The repository includes a [`LICENSE`](LICENSE) file. Refer to that file for the
