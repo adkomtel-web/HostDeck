@@ -6,11 +6,6 @@ HostDeck to aplikacja na Androida do zdalnego sterowania **Kodi**. Udostępnia
 także sterowanie myszą i dźwiękiem komputera przez **KDE Connect**. Telefon i
 kontrolowane urządzenia powinny być połączone z tą samą zaufaną siecią lokalną.
 
-Główną częścią projektu jest aplikacja na Androida. Folder `desktop-receiver/`
-zawiera starszy odbiornik sterowania myszą dla wcześniejszych wersji HostDeck
-i do ręcznych testów. Aktualna aplikacja Android łączy się bezpośrednio przez
-KDE Connect i nie wymaga tego odbiornika.
-
 ## Funkcje
 
 ### Pilot Kodi
