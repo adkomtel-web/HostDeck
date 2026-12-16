@@ -77,62 +77,6 @@ Kodi web server to the public internet.
 Pair only with devices you recognize. If a pairing verification key is shown,
 compare it with the key on the computer before accepting.
 
-## Open and build in Android Studio
-
-1. Clone or download this repository.
-2. In Android Studio, choose **Open** and select the folder containing this
-   `README.md` and `settings.gradle.kts`.
-3. Allow Gradle sync to finish and install the Android SDK requested by the
-   project if Android Studio prompts you.
-4. Select the `app` run configuration and an Android device or emulator, then
-   click **Run**.
-
-The project uses Gradle, Kotlin, and Jetpack Compose. Android SDK values in
-`app/build.gradle.kts`:
-
-| Setting | Value |
-| --- | --- |
-| `minSdk` | 24 (Android 7.0) |
-| `targetSdk` | 34 |
-| `compileSdk` | 34 |
-| `versionName` | 1.0 |
-
-Build from a terminal in the project root:
-
-```sh
-# Linux or macOS
-./gradlew :app:assembleDebug
-./gradlew :app:assembleRelease
-```
-
-On Windows, use `gradlew.bat` instead of `./gradlew`.
-
-The debug APK is written to
-`app/build/outputs/apk/debug/app-debug.apk`. The release build is minified and
-resource-shrunk. The current Gradle configuration does not define a release
-signing key, so `app/build/outputs/apk/release/app-release-unsigned.apk` must
-be signed before normal installation or distribution.
-
-Do not commit signing keys, passwords, or machine-specific `local.properties`.
-The root `.gitignore` excludes common build outputs and local signing files.
-
-## Project layout
-
-```text
-.
-├── app/
-│   └── src/main/
-│       ├── java/com/hostdeck/app/   # Kotlin app, Kodi, discovery, KDE Connect
-│       └── res/                     # Android resources and app icon
-├── desktop-receiver/                # Legacy standalone computer receiver
-├── gradle/                          # Gradle wrapper configuration
-├── .gitignore
-├── build.gradle.kts
-├── gradlew
-├── gradlew.bat
-└── settings.gradle.kts
-```
-
 ## License
 
 The repository includes a [`LICENSE`](LICENSE) file. Refer to that file for the
