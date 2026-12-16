@@ -6,11 +6,6 @@ HostDeck is an Android remote control for **Kodi**. It also provides mouse and
 system audio controls for a computer through **KDE Connect**. The phone and the
 devices it controls should be on the same trusted local network.
 
-The Android app is the main project. `desktop-receiver/` contains a legacy
-computer-side mouse receiver for older HostDeck versions and manual testing.
-The current Android app connects directly through KDE Connect and does not
-require that receiver.
-
 ## Features
 
 ### Kodi remote
