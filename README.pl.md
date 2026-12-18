@@ -36,7 +36,7 @@ kontrolowane urządzenia powinny być połączone z tą samą zaufaną siecią l
 - Wiele motywów i kolorów akcentu.
 - Języki interfejsu: polski, angielski, niemiecki, hiszpański, francuski,
   rosyjski, ukraiński, czeski, słowacki, węgierski, białoruski, chiński,
-  japoński, perski i arabski (Arabia Saudyjska).
+  japoński.
 - Konfigurowalny układ sterowania myszą i wygląd przycisków.
 
 ## Wymagania
