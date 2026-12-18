@@ -35,8 +35,7 @@ devices it controls should be on the same trusted local network.
 
 - Multiple themes and accent colors.
 - Interface languages: Polish, English, German, Spanish, French, Russian,
-  Ukrainian, Czech, Slovak, Hungarian, Belarusian, Chinese, Japanese, Persian,
-  and Arabic (Saudi Arabia).
+  Ukrainian, Czech, Slovak, Hungarian, Belarusian, Chinese, Japanese.
 - Configurable mouse control layout and button appearance.
 
 ## Requirements
