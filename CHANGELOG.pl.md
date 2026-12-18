@@ -1,5 +1,7 @@
 Rejestr zmian (Changelog)
 
+V 1.0.0 - 2026-12-17
+
 Dodano
 
 • Pilot Kodi
