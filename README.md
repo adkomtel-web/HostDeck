@@ -31,12 +31,23 @@ devices it controls should be on the same trusted local network.
 - Starts KDE Connect discovery when the Mouse tab is opened, rather than while
   the app is starting.
 
-### App preferences
+### App Preferences
+-Multiple themes and accent colors.
+Interface languages: Polish, English, German, Spanish, French, Russian, Ukrainian, Czech, Slovak, Hungarian, Belarusian, Chinese, and Japanese.
 
-- Multiple themes and accent colors.
-- Interface languages: Polish, English, German, Spanish, French, Russian,
-  Ukrainian, Czech, Slovak, Hungarian, Belarusian, Chinese, Japanese.
-- Configurable mouse control layout and button appearance.
+Translation Notice
+
+Translations into languages other than the original application language have been generated using artificial intelligence (AI).
+
+While every effort has been made to ensure accuracy and consistency, some translations may contain errors or inaccuracies.
+
+If you are a native speaker or fluent in any of the supported languages and notice any translation issues, your feedback and contributions would be greatly appreciated.
+
+Please feel free to contact me if you would like to help improve the translations.
+
+Thank you for your support!
+
+Configurable mouse control layout and button appearance.
 
 ## Requirements
 
