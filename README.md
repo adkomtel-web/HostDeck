@@ -83,4 +83,4 @@ app's license and terms.
 
 ## Project website
 
-[HostDeck Android Pilot — Kodi remote and laptop mouse](https://fairmods.blogspot.com/2026/12/hostdeck-android-pilot-kodi-mysz-laptopa.html)
+[HostDeck Android Pilot — Kodi remote and laptop mouse](https://fairmods.blogspot.com/2026/12/hostdeck-android-kodi-remote-touchpad.html)
