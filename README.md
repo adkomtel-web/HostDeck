@@ -103,13 +103,5 @@ app's license and terms.
 ## Project website
  
 [HostDeck Android Pilot — Kodi remote and laptop mouse](https://fairmods.blogspot.com/2026/12/hostdeck-android-kodi-remote-touchpad.html)
- 
-## Building
- 
-JDK 17 and the Android SDK are required.
- 
-    ./gradlew assembleRelease
- 
-The unsigned APK is written to app/build/outputs/apk/release/.
- 
+
 [Privacy policy](privacy-policy.md) · [Changelog](CHANGELOG.md) · License: GPL-3.0
