@@ -1,1 +1,0 @@
-Control Kodi devices over your local Wi-Fi network.
