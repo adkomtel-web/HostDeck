@@ -1,8 +1,26 @@
+# Changelog
 
+## 1.1.0
 
-Changelog
+### New
+- Keyboard for the paired device through KDE Connect
+- Kodi library, live TV, radio, recordings and add-on menus inside the app
+- Suspend and shut down the paired device through KDE Connect
+- Wake on LAN
+- Swipe between screens
+- 24 more European languages (partly translated); the app follows the system language
 
- V 1.0.0 - 2026-12-17
+### Fixed and improved
+- Kodi password is encrypted with Android Keystore; app backup is disabled
+- Smoother mouse movement
+- Larger settings dialogs, consistent button shape and accent color
+- The menu no longer opens with a swipe
+- Red shutdown button, drawer menu aligned to the top
+- Enter and Tab typed from the phone are sent as real keys
+- Polish diacritics corrected
+
+## 1.0.0 - 2026-12-17
+
 
 Added
 
