@@ -16,7 +16,6 @@ Rejestr zmian (Changelog)
 - Poprawiona ikona startowa, okna ustawień, kształt przycisków i kolory
 - Menu nie otwiera się już gestem
 - Poprawione polskie znaki
-- Usunięte języki arabski (Arabia Saudyjska) i perski
 - Poprawione rozłączanie przy zamykaniu aplikacji
  
 V 1.0.0 - 2026-12-17
