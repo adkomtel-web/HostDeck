@@ -1,0 +1,9 @@
+HostDeck is a remote control for Kodi and for devices running KDE Connect.
+
+Kodi: navigation, playback, media library, live TV, add-on menus.
+
+KDE Connect: touchpad, keyboard, volume, and suspend or shutdown through the Run commands plugin.
+
+Also: Wake on LAN, themes and accent colors, many interface languages (some partly translated).
+
+No ads, no analytics, no accounts. The app works on your local network. The connection to Kodi uses unencrypted HTTP, so use it only on trusted networks.

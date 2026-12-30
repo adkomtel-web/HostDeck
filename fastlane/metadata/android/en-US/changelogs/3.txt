@@ -1,0 +1,7 @@
+- Keyboard, suspend and shutdown via KDE Connect
+- Full Kodi library, TV and add-on menus
+- Wake on LAN
+- Swipe between screens
+- More European languages, follows system language
+- Encrypted Kodi password
+- Smoother mouse, fixed splash icon and layout
