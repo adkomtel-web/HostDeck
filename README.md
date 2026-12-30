@@ -97,3 +97,28 @@ app's license and terms.
 ## Project website
 
 [HostDeck Android Pilot — Kodi remote and laptop mouse](https://fairmods.blogspot.com/2026/12/hostdeck-android-kodi-remote-touchpad.html)
+
+## New in 1.1.0
+
+- Keyboard for the paired device through KDE Connect.
+- Kodi library, TV and add-on menus inside the app.
+- Suspend and shutdown of the paired device through KDE Connect. Enable the "Run commands" plugin and add commands named "Suspend" and "Shutdown".
+- Wake on LAN. The MAC address can be read from some devices (mainly Windows) or typed in by hand.
+- Swipe between screens, one button shape and accent color across the app.
+- Kodi password encrypted with Android Keystore; app backup disabled.
+- The app follows the system language. Some languages are only partly translated.
+
+## Building
+
+JDK 17 and the Android SDK are required.
+
+    ./gradlew assembleRelease
+
+The unsigned APK is written to app/build/outputs/apk/release/.
+
+[Privacy policy](privacy-policy.md) · [Changelog](CHANGELOG.md) · License: GPL-3.0
+
+
+## Project website
+
+[HostDeck Android Pilot — Kodi remote and laptop mouse](https://fairmods.blogspot.com/2026/12/hostdeck-android-kodi-remote-touchpad.html)
