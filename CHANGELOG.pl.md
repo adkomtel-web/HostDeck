@@ -1,4 +1,16 @@
 Rejestr zmian (Changelog)
+
+## 1.1.1
+
+- Komunikat o połączeniu z Kodi ukryty na ekranie Mysz i klawiatura
+- Naprawione drżenie i rozmazane napisy po obrocie ekranu
+- Zapisany lub wpisany adres Kodi nie jest już zastępowany innym wykrytym
+- Ekran pilota można przewijać w poziomie
+- Można zapisać Kodi bez hasła i zmienić nazwę użytkownika
+- Wykrywanie korzysta z portu ogłoszonego przez Kodi
+- Skanowanie sieci zatrzymuje się w tle i działa rzadziej
+- Czytelniejsze komunikaty o błędnym haśle i braku dodatku TV
+- Wstecz zamyka menu boczne; zamknięcie Kodi wymaga potwierdzenia
  
 ## 1.1.0
  
