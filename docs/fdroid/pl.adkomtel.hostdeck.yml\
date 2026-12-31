@@ -1,0 +1,27 @@
+Categories:
+  - Remote Controller
+License: GPL-3.0-only
+AuthorName: AD-KOMTEL
+AuthorEmail: adkomtel@gmail.com
+SourceCode: https://gitlab.com/adkomtel/HostDeck
+IssueTracker: https://gitlab.com/adkomtel/HostDeck/-/issues
+Changelog: https://gitlab.com/adkomtel/HostDeck/-/blob/HEAD/CHANGELOG.md
+Donate: https://buycoffee.to/fairmods
+
+AutoName: HostDeck
+
+RepoType: git
+Repo: https://gitlab.com/adkomtel/HostDeck.git
+
+Builds:
+  - versionName: 1.1.1
+    versionCode: 4
+    commit: REPLACE_WITH_FULL_HASH_OF_v1.1.1
+    subdir: app
+    gradle:
+      - yes
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: 1.1.1
+CurrentVersionCode: 4
