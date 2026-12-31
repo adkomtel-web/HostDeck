@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.1.1
+
+- Kodi connection banner is hidden on the Mouse and keyboard screen
+- Fixed shaking and blurred text after rotating the screen
+- Saved or typed Kodi address is no longer replaced by another discovered Kodi
+- Remote screen can be scrolled in landscape
+- Kodi without a password can be saved; username can be changed
+- Discovery uses the port announced by Kodi
+- Network scan stops in the background and runs less often
+- Clearer messages for wrong password and missing TV add-on
+- Back closes the side menu; quitting Kodi asks for confirmation
+
 ## 1.1.0
 
 ### New
