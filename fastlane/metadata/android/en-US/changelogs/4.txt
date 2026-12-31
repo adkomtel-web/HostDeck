@@ -1,0 +1,8 @@
+- Saved Kodi address is no longer replaced
+- Landscape remote can be scrolled; rotation fixed
+- Kodi without password; custom username
+- Uses the announced Kodi port
+- Network scan stops in background
+- Clearer error messages
+- Back closes the menu; confirm before quitting Kodi
+- PayPal support link
