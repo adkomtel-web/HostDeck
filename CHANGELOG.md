@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.1.1
+## 1.1.1 - 2026-12-31
 
 - Kodi connection banner is hidden on the Mouse and keyboard screen
 - Fixed shaking and blurred text after rotating the screen
@@ -12,7 +12,7 @@
 - Clearer messages for wrong password and missing TV add-on
 - Back closes the side menu; quitting Kodi asks for confirmation
 
-## 1.1.0
+## 1.1.0 - 2026-12-29
 
 ### New
 - Keyboard for the paired device through KDE Connect
